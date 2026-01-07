@@ -1,0 +1,223 @@
+{
+    "personal": {
+        "name": "Sagar K Chaudhary",
+        "role": "Data Science Student",
+        "institute": "IIT Madras",
+        "location": "Chennai, India",
+        "email": "23f2002523@ds.iitm.ac.in",
+        "github": "https://github.com/23f2002523",
+        "linkedin": "https://www.linkedin.com/in/sagar-k-chaudhary-5a1203299/",
+        "leetcode": "https://leetcode.com/u/urscoder/",
+        "hackerrank": "https://www.hackerrank.com/profile/23f2002523",
+        "codolio": "https://codolio.com/profile/North%20Mind",
+        "instagram": "https://www.instagram.com/__urstrulysagar_/?hl=en",
+        "about": "I am a 2nd-year Data Science student at IIT Madras with a strong passion for Artificial Intelligence and Research. I am actively looking for opportunities to collaborate with like minded individuals to apply my skills in real world problems. I also enjoy frontend development and participating in hackathons.",
+        "heroTagline": "Building the future with Data & AI."
+    },
+    "skills": [
+        {
+            "name": "Python",
+            "category": "Technical Skills",
+            "level": 80
+        },
+        {
+            "name": "Flask",
+            "category": "Technical Skills",
+            "level": 75
+        },
+        {
+            "name": "JavaScript",
+            "category": "Technical Skills",
+            "level": 75
+        },
+        {
+            "name": "Vue.js",
+            "category": "Technical Skills",
+            "level": 70
+        },
+        {
+            "name": "React.js",
+            "category": "Technical Skills",
+            "level": 60
+        },
+        {
+            "name": "Java",
+            "category": "Technical Skills",
+            "level": 75
+        },
+        {
+            "name": "SQL",
+            "category": "Technical Skills",
+            "level": 85
+        },
+        {
+            "name": "VS Code",
+            "category": "Developer Tools",
+            "level": 90
+        },
+        {
+            "name": "GitHub",
+            "category": "Developer Tools",
+            "level": 85
+        },
+        {
+            "name": "Docker",
+            "category": "Developer Tools",
+            "level": 60
+        },
+        {
+            "name": "Thunder Client",
+            "category": "Developer Tools",
+            "level": 75
+        },
+        {
+            "name": "Jupyter Notebook",
+            "category": "Developer Tools",
+            "level": 90
+        },
+        {
+            "name": "Linux",
+            "category": "Developer Tools",
+            "level": 70
+        },
+        {
+            "name": "Figma",
+            "category": "Developer Tools",
+            "level": 80
+        },
+        {
+            "name": "Competitive Sports",
+            "category": "Soft Skills",
+            "level": 100
+        },
+        {
+            "name": "Leadership",
+            "category": "Soft Skills",
+            "level": 90
+        },
+        {
+            "name": "Public Speaking",
+            "category": "Soft Skills",
+            "level": 85
+        },
+        {
+            "name": "Content Writing",
+            "category": "Soft Skills",
+            "level": 60
+        },
+        {
+            "name": "Team Management",
+            "category": "Soft Skills",
+            "level": 85
+        },
+        {
+            "name": "Communication",
+            "category": "Soft Skills",
+            "level": 90
+        },
+        {
+            "name": "Analytical Thinking",
+            "category": "Soft Skills",
+            "level": 85
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Kochi Metro Rail Limited",
+            "description": "SIH'25 Problem given by Government of Kerala to solve the problem of kochi metro realted to management of thier train fleet, thier schedule, maintenanace and other related issues.",
+            "tech": [
+                "React",
+                "Pandas",
+                "flask"
+            ],
+            "link": "https://github.com/23f2002523/KMRL_SIH"
+        },
+        {
+            "id": 2,
+            "title": "ParkEaze",
+            "description": "A full stack webapp as vehicle parking management system. This is a coursework project of modern application development ",
+            "tech": [
+                "Vue.js",
+                "flask",
+                "celery",
+                "redis"
+            ],
+            "link": "https://github.com/23f2002523/ParkEaze"
+        },
+        {
+            "id": 3,
+            "title": "AgriBotics",
+            "description": "A mobile app to help farmers in their agricultural activities from swoing to harvesting. It contains features like crop prediction, weather forecast, soil analysis, pest prediction, and more.",
+            "tech": [
+                "React Native",
+                "FastApi",
+                "AI/ML"
+            ],
+            "link": "https://github.com/23f2002523/Agribotics_mobile"
+        }
+    ],
+    "experience": [
+        {
+            "id": 1,
+            "role": "Web Developer",
+            "company": "Anitum Technologies Pvt Ltd",
+            "duration": "Nov. 2025 - Present",
+            "description": "Annotating and Building a full stack solution for the Anitum to optimize the restraurant productivity."
+        },
+        {
+            "id": 2,
+            "role": "Operational Lead",
+            "company": "SoApp",
+            "duration": "June 2025 - Present",
+            "description": "Oversees day-to-day operations to ensure processes run smoothly, efficiently, and on schedule. Coordinating across teams, managing workflows, and resolving issues to ensure timely and high-quality execution of goals"
+        },
+        {
+            "id": 3,
+            "role": "Event Head",
+            "company": "Paradox, IIT Madras",
+            "duration": "March 2025 - July 2025",
+            "description": "Was part of Paradox'25 organisers community and Organised a sports event(KHO-KHO) at the IITM annual college fest."
+        },
+        {
+            "id": 4,
+            "role": "Sponsership Core Team",
+            "company": "Sportify",
+            "duration": "Feb. 2025 - July 2025",
+            "description": "Was part of Paradox'25 organisers community and Organised a sports event(KHO-KHO) at the IITM annual college fest."
+        },
+        {
+            "id": 5,
+            "role": "Student Coordinator",
+            "company": "AWS Cloud Club",
+            "duration": "Aug. 2024 - July 2025",
+            "description": "Core member of AWS Cloud Club of IIT Madras"
+        }
+    ],
+    "achievements": [
+        {
+            "id": 1,
+            "title": "Smart India Hackathon",
+            "description": "Cleared the internal SIH round and enter to the final round of SIH 2025 for developing an innovative solution for the Kochi Metro Rail Limited(KMRL) given by government of Kerala.",
+            "date": "2025"
+        },
+        {
+            "id": 2,
+            "title": "NIT Delhi Hackathon",
+            "description": "Went to the last round of the hackathon called as CODESLAYER'25 organised by NIT,Delhi",
+            "date": "2025"
+        },
+        {
+            "id": 3,
+            "title": "Best Project",
+            "description": "Scored 100/100 in the coursework project of developing a full-stack webapp",
+            "date": "2025"
+        },
+        {
+            "id": 4,
+            "title": "Organised a sports event",
+            "description": "Organised a sports event(KHO-KHO) at the IITM annual college fest ",
+            "date": "2025"
+        }
+    ]
+}
